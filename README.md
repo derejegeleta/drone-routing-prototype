@@ -1,5 +1,5 @@
 # Battery-limited drone routing around no-fly zones (toy prototype)
-
+![Routes](result_with_nofly.png)
 A small mixed-integer model that extends a vehicle-routing formulation I first
 wrote in Python for a biogas collection network in western Ethiopia. Two
 drone-specific features are added:
